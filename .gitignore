@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+credit_ledger.db
+*.sqlite
+*.sqlite3
+ledger.csv

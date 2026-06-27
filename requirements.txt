@@ -1,5 +1,1 @@
-pandas
-numpy
-yfinance
-ta
-requests
+# This project uses only the Python standard library.
